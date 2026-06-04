@@ -1,0 +1,6 @@
+{
+  "name": "AI Text Humanizer",
+  "description": "An elegant application that thoroughly removes the mechanical feel of AI-generated text, transforming it into highly natural, human-like Chinese prose according to five distinct styling rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
