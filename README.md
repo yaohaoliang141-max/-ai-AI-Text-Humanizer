@@ -22,7 +22,8 @@
 | **套话捕获清单** | 列出本次识别并清除的所有 AI 机械词汇 |
 | **调校历史记录** | 最多保存 20 条历史，随时一键回溯加载 |
 
----
+---<img width="1364" height="733" alt="image" src="https://github.com/user-attachments/assets/3776f81e-122f-4cea-a807-a3c9fa079abd" />
+
 
 ## 🛠 技术栈
 
