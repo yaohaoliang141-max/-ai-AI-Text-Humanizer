@@ -1,4 +1,4 @@
-# The Scribe's Ghost · 笔墨之灵
+# AI Text Humanizer (笔墨之灵)
 
 > AI 文本去机械化工坊 —— 让 AI 生成的内容，重新流淌出人类的笔墨温度。
 
