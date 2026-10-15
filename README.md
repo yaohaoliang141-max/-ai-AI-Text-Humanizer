@@ -44,8 +44,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yaohaoliang141-max/-ai-AI-Text-Humanizer.git
-cd -ai-AI-Text-Humanizer
+git clone https://github.com/yaohaoliang141-max/ai-text-humanizer.git
+cd ai-text-humanizer
 ```
 
 ### 2. 安装依赖
